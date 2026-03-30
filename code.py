@@ -1,4 +1,4 @@
-print("simple calculator")
+print("simple calculator app")
 num_1= float(input("enter the 1st number:"))
 num_2= float(input("enter the 2nd number:"))
 sum=num_1 + num_2
